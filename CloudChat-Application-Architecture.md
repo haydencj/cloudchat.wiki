@@ -6,6 +6,7 @@
 /signup         - User registration page
 /logout         - Logout handler
 ```
+Authentication routes may change if we use Auth0.
 
 ### Main Application Routes
 ```
@@ -30,6 +31,7 @@
   Request: { email, password }
   Response: { token, userId, email, name }
 ```
+Again, will be different if use Auth0
 
 ### Messages
 ```
